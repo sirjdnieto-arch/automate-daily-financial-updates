@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T10:15:07.182549+00:00",
+  "generated_at": "2026-12-20T10:20:02.193708+00:00",
   "tickers_analyzed": 110,
   "results": [
     {
@@ -123,6 +123,21 @@
       "Razones": "MACD 🟢 acelerando (1v) | Azul K 🟢 positivo↑ (2v) | Media K 🟢 en área (2v) | BBWP 🟢 cargando 32%↑ | PVI 🔴 bajo EMA25 | sobre EMA200 | Bitman ⚪ indefinición (2v) | ⚡ Azul pendiente fuerte (z=2.7) — movimiento violento probable | BBWP tuvo compresión hace 3v — energía acumulada"
     },
     {
+      "Ticker": "BTC-USD",
+      "Tendencia": "MD25:🔴 E200:🔴",
+      "RSI": "🟢 4v ➖",
+      "MACD": "🟢 ➖ 0.20 Sep",
+      "Koncorde": "🟢🟢 1v",
+      "PVI": "🔴 —",
+      "Bitman": "RETROCESO ALCISTA (ciclo 124v / fresco —) 📈",
+      "Div": "🟢 ALCISTA FRESCA (4v)",
+      "BBWP": "⚪ → 75.0%",
+      "Velas⏱": "M:4v Az:2v Me:1v B:—",
+      "Score": "4/5",
+      "Señal": "🟡 COMPRA 50%",
+      "Razones": "MACD 🟢 acelerando (4v) | Azul K 🟢 positivo↑ (2v) | Media K 🟢 en área (1v) | BBWP 🟢 alto 75% (compresión hace 18v) | PVI 🔴 bajo EMA25 | 🔴 bajo EMA200 — precaución | Bitman ⚪ retroceso alcista (124v) | BBWP tuvo compresión hace 18v — energía acumulada | 🟢 Div alcista RSI FRESCA (4v) | 🔴 Precio bajo EMA200 — contexto bajista"
+    },
+    {
       "Ticker": "CAT",
       "Tendencia": "MD25:🟢 E200:🔴",
       "RSI": "🔴 0v ➖",
@@ -155,17 +170,17 @@
     {
       "Ticker": "ETH-USD",
       "Tendencia": "MD25:🟢 E200:🔴",
-      "RSI": "🟢 3v ➕",
-      "MACD": "🟢 ➖ 0.72 Sep",
+      "RSI": "🟢 4v ➖",
+      "MACD": "🟢 ➖ 0.28 Sep",
       "Koncorde": "🟢🟢 1v",
-      "PVI": "🟢 1v",
-      "Bitman": "RETROCESO ALCISTA (ciclo 11v / fresco —) 📈",
-      "Div": "⚪ bajista caduc (146v)",
-      "BBWP": "⚪ ↑ 62.3%",
-      "Velas⏱": "M:3v Az:2v Me:1v B:—",
-      "Score": "5/5",
+      "PVI": "🔴 —",
+      "Bitman": "RETROCESO ALCISTA (ciclo 12v / fresco —) 📈",
+      "Div": "⚪ bajista caduc (147v)",
+      "BBWP": "⚪ ↑ 69.4%",
+      "Velas⏱": "M:4v Az:3v Me:1v B:—",
+      "Score": "4/5",
       "Señal": "🟡 COMPRA 50%",
-      "Razones": "MACD 🟢 acelerando (3v) | Azul K 🟢 positivo↑ (2v) | Media K 🟢 en área (1v) | BBWP 🟢 alto 62% | PVI 🟢 sobre EMA25 y acelerando (1v) | 🔴 bajo EMA200 — precaución | Bitman ⚪ retroceso alcista (11v) | 🔴 Precio bajo EMA200 — contexto bajista"
+      "Razones": "MACD 🟢 acelerando (4v) | Azul K 🟢 positivo↑ (3v) | Media K 🟢 en área (1v) | BBWP 🟢 alto 69% | PVI 🔴 bajo EMA25 | 🔴 bajo EMA200 — precaución | Bitman ⚪ retroceso alcista (12v) | 🔴 Precio bajo EMA200 — contexto bajista"
     },
     {
       "Ticker": "IFX.DE",
@@ -331,21 +346,6 @@
       "Score": "3/5",
       "Señal": "👀 VIGILAR",
       "Razones": "MACD 🟢 acelerando (6v) | Azul K ⚪ positivo plano | Media K 🟢 en área (7v) | BBWP 🟢 alto 92% | PVI ⚪ sobre EMA25 decelerando | sobre EMA200 | Bitman 🟢 impulso alcista (ciclo 27v / fresco 3v)"
-    },
-    {
-      "Ticker": "BTC-USD",
-      "Tendencia": "MD25:🔴 E200:🔴",
-      "RSI": "🟢 3v ➖",
-      "MACD": "🟢 ➖ 0.46 Sep",
-      "Koncorde": "🔴🟢 3v",
-      "PVI": "🔴 —",
-      "Bitman": "RETROCESO ALCISTA (ciclo 123v / fresco —) 📈",
-      "Div": "🟢 ALCISTA FRESCA (3v)",
-      "BBWP": "⚪ ↓ 75.8%",
-      "Velas⏱": "M:3v Az:— Me:3v B:—",
-      "Score": "3/5",
-      "Señal": "👀 VIGILAR",
-      "Razones": "MACD 🟢 acelerando (3v) | Azul K 🔴 negativo | Media K 🟢 en área (3v) | BBWP 🟢 alto 76% (compresión hace 17v) | PVI 🔴 bajo EMA25 | 🔴 bajo EMA200 — precaución | Bitman ⚪ retroceso alcista (123v) | BBWP tuvo compresión hace 17v — energía acumulada | 🟢 Div alcista RSI FRESCA (3v) | 🔴 Precio bajo EMA200 — contexto bajista"
     },
     {
       "Ticker": "BZUN",
@@ -514,18 +514,18 @@
     },
     {
       "Ticker": "XRP-USD",
-      "Tendencia": "MD25:🟡 E200:🔴",
-      "RSI": "🟢 3v ➖",
-      "MACD": "🟢 ➖ 0.55 Sep",
-      "Koncorde": "🟢🟢 3v",
+      "Tendencia": "MD25:🔴 E200:🔴",
+      "RSI": "🟢 4v ➖",
+      "MACD": "🟢 ➖ 0.20 Sep",
+      "Koncorde": "🟢🟢 1v",
       "PVI": "🔴 —",
-      "Bitman": "RETROCESO BAJISTA (ciclo 16v / fresco —) 📉",
-      "Div": "🟢 ALCISTA FRESCA (3v)",
-      "BBWP": "⚪ → 48.4%",
-      "Velas⏱": "M:3v Az:2v Me:3v B:—",
+      "Bitman": "RETROCESO BAJISTA (ciclo 17v / fresco —) 📉",
+      "Div": "🟢 ALCISTA FRESCA (4v)",
+      "BBWP": "⚪ → 46.0%",
+      "Velas⏱": "M:4v Az:3v Me:1v B:—",
       "Score": "3/5",
       "Señal": "👀 VIGILAR",
-      "Razones": "MACD 🟢 acelerando (3v) | Azul K 🟢 positivo↑ (2v) | Media K 🟢 en área (3v) | BBWP ⚪ zona media 48% | PVI 🔴 bajo EMA25 | 🟠 precio en zona soporte MCG25/EMA200 | Bitman 🔴 retroceso bajista (16v) | BBWP tuvo compresión hace 17v — energía acumulada | 🟢 Div alcista RSI FRESCA (3v) | 🔴 Precio bajo EMA200 — contexto bajista"
+      "Razones": "MACD 🟢 acelerando (4v) | Azul K 🟢 positivo↑ (3v) | Media K 🟢 en área (1v) | BBWP ⚪ zona media 46% | PVI 🔴 bajo EMA25 | 🔴 bajo EMA200 — precaución | Bitman 🔴 retroceso bajista (17v) | BBWP tuvo compresión hace 18v — energía acumulada | 🟢 Div alcista RSI FRESCA (4v) | 🔴 Precio bajo EMA200 — contexto bajista"
     },
     {
       "Ticker": "BRK-B",
@@ -978,6 +978,21 @@
       "Razones": "MACD 🔴 negativo | Azul K 🔴 negativo | Media K 🔴 fuera | BBWP ⚪ zona media 40% | PVI 🔴 bajo EMA25 | 🟠 precio en zona soporte MCG25/EMA200 | Bitman ⚪ indefinición (141v) | BBWP tuvo compresión hace 4v — energía acumulada | 🔴 Div bajista RSI (10v) — cautela"
     },
     {
+      "Ticker": "GC=F",
+      "Tendencia": "MD25:🔴 E200:🔴",
+      "RSI": "🔴 0v ➖",
+      "MACD": "🟢 ➖ -0.13 Jun",
+      "Koncorde": "🔴🟢 7v",
+      "PVI": "🔴 —",
+      "Bitman": "RETROCESO ALCISTA (ciclo 31v / fresco —) 📈",
+      "Div": "🟡 ALCISTA ctx (46v)",
+      "BBWP": "🟢 ↓ 17.9%",
+      "Velas⏱": "M:— Az:— Me:7v B:—",
+      "Score": "1/5",
+      "Señal": "🔴 VENTA",
+      "Razones": "MACD ⚪ decelerando | Azul K 🔴 negativo | Media K 🟢 en área (7v) | BBWP 🔴 compresión plana 18% | PVI 🔴 bajo EMA25 | 🔴 bajo EMA200 — precaución | Bitman ⚪ retroceso alcista (31v) | BBWP tuvo compresión hace 0v — energía acumulada | Div alcista RSI contexto (46v) | 🔴 Precio bajo EMA200 — contexto bajista"
+    },
+    {
       "Ticker": "HD",
       "Tendencia": "MD25:🔴 E200:🟡",
       "RSI": "🔴 0v ➖",
@@ -1104,13 +1119,13 @@
       "MACD": "🔴 ➖ -0.07 Sep",
       "Koncorde": "🔴🔴 7v",
       "PVI": "🔴 —",
-      "Bitman": "INDEFINICIÓN (ciclo 46v / fresco —) ⬜",
+      "Bitman": "IMPULSO BAJISTA (ciclo 1v / fresco —) 📉",
       "Div": "🟠 BAJISTA ctx (24v)",
       "BBWP": "⚪ ↑ 65.1%",
       "Velas⏱": "M:— Az:— Me:— B:—",
       "Score": "1/5",
       "Señal": "🔴 VENTA",
-      "Razones": "MACD 🔴 negativo | Azul K 🔴 negativo | Media K 🔴 fuera | BBWP 🟢 alto 65% (compresión hace 4v) | PVI 🔴 bajo EMA25 | sobre EMA200 | Bitman ⚪ indefinición (46v) | BBWP tuvo compresión hace 4v — energía acumulada"
+      "Razones": "MACD 🔴 negativo | Azul K 🔴 negativo | Media K 🔴 fuera | BBWP 🟢 alto 65% (compresión hace 4v) | PVI 🔴 bajo EMA25 | sobre EMA200 | Bitman 🔴 impulso bajista (1v) | BBWP tuvo compresión hace 4v — energía acumulada"
     },
     {
       "Ticker": "LMT",
@@ -1416,16 +1431,16 @@
       "Ticker": "SI=F",
       "Tendencia": "MD25:🔴 E200:🔴",
       "RSI": "🔴 0v ➖",
-      "MACD": "🟢 ➖ 0.01 Sep",
+      "MACD": "🟢 ➖ 0.07 Sep",
       "Koncorde": "🔴🟢 10v",
       "PVI": "🔴 —",
       "Bitman": "RETROCESO ALCISTA (ciclo 15v / fresco —) 📈",
       "Div": "⚪ alcista caduc (109v)",
-      "BBWP": "⚪ → 27.8%",
+      "BBWP": "⚪ → 26.6%",
       "Velas⏱": "M:2v Az:— Me:10v B:—",
       "Score": "2/5",
       "Señal": "🔴 VENTA",
-      "Razones": "MACD 🟢 acelerando (2v) | Azul K 🔴 negativo | Media K 🟢 en área (10v) | BBWP 🔴 compresión plana 28% | PVI 🔴 bajo EMA25 | 🔴 bajo EMA200 — precaución | Bitman ⚪ retroceso alcista (15v) | BBWP tuvo compresión hace 24v — energía acumulada | 🔴 Precio bajo EMA200 — contexto bajista"
+      "Razones": "MACD 🟢 acelerando (2v) | Azul K 🔴 negativo | Media K 🟢 en área (10v) | BBWP 🔴 compresión plana 27% | PVI 🔴 bajo EMA25 | 🔴 bajo EMA200 — precaución | Bitman ⚪ retroceso alcista (15v) | BBWP tuvo compresión hace 24v — energía acumulada | 🔴 Precio bajo EMA200 — contexto bajista"
     },
     {
       "Ticker": "SIE.DE",
@@ -1561,21 +1576,6 @@
       "Score": "2/5",
       "Señal": "⛔ SIN SETUP",
       "Razones": "MACD 🟢 acelerando (2v) | Azul K 🔴 negativo | Media K 🟢 en área (2v) | BBWP 🔴 compresión plana 11% | PVI ⚪ sobre EMA25 decelerando | 🟠 precio en zona soporte MCG25/EMA200 | Bitman 🔴 retroceso bajista (31v) | BBWP tuvo compresión hace 0v — energía acumulada | 🔴 Precio bajo EMA200 — contexto bajista"
-    },
-    {
-      "Ticker": "GC=F",
-      "Tendencia": "MD25:🔴 E200:🔴",
-      "RSI": "🔴 0v ➖",
-      "MACD": "🟢 ➖ -0.13 Jun",
-      "Koncorde": "🟢🟢 7v",
-      "PVI": "🔴 —",
-      "Bitman": "RETROCESO ALCISTA (ciclo 31v / fresco —) 📈",
-      "Div": "🟡 ALCISTA ctx (46v)",
-      "BBWP": "🟢 ↓ 17.9%",
-      "Velas⏱": "M:— Az:2v Me:7v B:—",
-      "Score": "2/5",
-      "Señal": "⛔ SIN SETUP",
-      "Razones": "MACD ⚪ decelerando | Azul K 🟢 positivo↑ (2v) | Media K 🟢 en área (7v) | BBWP 🔴 compresión plana 18% | PVI 🔴 bajo EMA25 | 🔴 bajo EMA200 — precaución | Bitman ⚪ retroceso alcista (31v) | ⚡ Azul pendiente fuerte (z=2.9) — movimiento violento probable | BBWP tuvo compresión hace 0v — energía acumulada | Div alcista RSI contexto (46v) | 🔴 Precio bajo EMA200 — contexto bajista"
     },
     {
       "Ticker": "MOMO",
