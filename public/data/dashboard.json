@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T13:05:00.161158+00:00",
+  "generated_at": "2027-01-02T11:41:55.498294+00:00",
   "tickers_analyzed": 110,
   "results": [
     {
@@ -106,21 +106,6 @@
       "Score": "3/5",
       "Señal": "👀 VIGILAR",
       "Razones": "MACD ⚪ decelerando | Azul K 🟢 positivo↑ (5v) | Media K 🟢 en área (20v) | BBWP 🟢 alto 85% | PVI ⚪ sobre EMA25 decelerando | sobre EMA200 | Bitman 🟢 impulso alcista (ciclo 29v / fresco 18v)"
-    },
-    {
-      "Ticker": "ETH-USD",
-      "Tendencia": "MD25:🟢 E200:🔴",
-      "RSI": "🔴 0v ➕",
-      "MACD": "🟢 ➕ -0.01 Jun",
-      "Koncorde": "🟢🟢 13v",
-      "PVI": "⚪ —",
-      "Bitman": "RETROCESO ALCISTA (ciclo 24v / fresco —) 📈",
-      "Div": "⚪ bajista caduc (159v)",
-      "BBWP": "⚪ ↑ 35.3%",
-      "Velas⏱": "M:— Az:1v Me:13v B:—",
-      "Score": "3/5",
-      "Señal": "👀 VIGILAR",
-      "Razones": "MACD ⚪ decelerando | Azul K 🟢 positivo↑ (1v) | Media K 🟢 en área (13v) | BBWP 🟢 cargando 35%↑ | PVI ⚪ sobre EMA25 decelerando | 🔴 bajo EMA200 — precaución | Bitman ⚪ retroceso alcista (24v) | 🔴 Precio bajo EMA200 — contexto bajista"
     },
     {
       "Ticker": "LIN.DE",
@@ -406,6 +391,21 @@
       "Score": "0/5",
       "Señal": "🔴 VENTA",
       "Razones": "MACD 🔴 negativo | Azul K ⚪ positivo plano | Media K 🔴 fuera | BBWP 🔴 compresión plana 29% | PVI ⚪ sobre EMA25 decelerando | sobre EMA200 | Bitman ⚪ indefinición (30v) | BBWP tuvo compresión hace 4v — energía acumulada | 🔴 Div bajista RSI (3v) — cautela"
+    },
+    {
+      "Ticker": "ETH-USD",
+      "Tendencia": "MD25:🟡 E200:🔴",
+      "RSI": "🔴 0v ➖",
+      "MACD": "🟢 ➖ -0.21 Jun",
+      "Koncorde": "🔴🔴 1v",
+      "PVI": "⚪ —",
+      "Bitman": "RETROCESO ALCISTA (ciclo 25v / fresco —) 📈",
+      "Div": "⚪ bajista caduc (160v)",
+      "BBWP": "⚪ → 33.7%",
+      "Velas⏱": "M:— Az:— Me:— B:—",
+      "Score": "0/5",
+      "Señal": "🔴 VENTA",
+      "Razones": "MACD ⚪ decelerando | Azul K 🔴 negativo | Media K 🔴 fuera | BBWP 🔴 compresión plana 34% | PVI ⚪ sobre EMA25 decelerando | 🟠 precio en zona soporte MCG25/EMA200 | Bitman ⚪ retroceso alcista (25v) | 🔴 Precio bajo EMA200 — contexto bajista"
     },
     {
       "Ticker": "FER.MC",
@@ -801,16 +801,16 @@
       "Ticker": "XRP-USD",
       "Tendencia": "MD25:🔴 E200:🔴",
       "RSI": "🔴 0v ➖",
-      "MACD": "🟢 ➖ -0.09 Jun",
-      "Koncorde": "🔴🔴 4v",
+      "MACD": "🟢 ➖ -0.20 Jun",
+      "Koncorde": "🔴🔴 5v",
       "PVI": "🔴 —",
-      "Bitman": "RETROCESO BAJISTA (ciclo 29v / fresco —) 📉",
-      "Div": "🟢 ALCISTA válida (16v)",
-      "BBWP": "⚪ ↑ 54.8%",
+      "Bitman": "RETROCESO BAJISTA (ciclo 30v / fresco —) 📉",
+      "Div": "🟢 ALCISTA válida (17v)",
+      "BBWP": "⚪ ↑ 69.4%",
       "Velas⏱": "M:— Az:— Me:— B:—",
-      "Score": "0/5",
+      "Score": "1/5",
       "Señal": "🔴 VENTA",
-      "Razones": "MACD ⚪ decelerando | Azul K 🔴 negativo | Media K 🔴 fuera | BBWP ⚪ zona media 55% | PVI 🔴 bajo EMA25 | 🔴 bajo EMA200 — precaución | Bitman 🔴 retroceso bajista (29v) | 🟢 Div alcista RSI válida (16v) | 🔴 Precio bajo EMA200 — contexto bajista"
+      "Razones": "MACD ⚪ decelerando | Azul K 🔴 negativo | Media K 🔴 fuera | BBWP 🟢 alto 69% (compresión hace 31v) | PVI 🔴 bajo EMA25 | 🔴 bajo EMA200 — precaución | Bitman 🔴 retroceso bajista (30v) | 🟢 Div alcista RSI válida (17v) | 🔴 Precio bajo EMA200 — contexto bajista"
     },
     {
       "Ticker": "ABBV",
@@ -1054,18 +1054,18 @@
     },
     {
       "Ticker": "BTC-USD",
-      "Tendencia": "MD25:🟢 E200:🔴",
+      "Tendencia": "MD25:🔴 E200:🔴",
       "RSI": "🔴 0v ➖",
-      "MACD": "🟢 ➖ -0.09 Jun",
-      "Koncorde": "🔴🟢 13v",
+      "MACD": "🟢 ➖ -0.22 Jun",
+      "Koncorde": "🔴🔴 1v",
       "PVI": "⚪ —",
-      "Bitman": "RETROCESO ALCISTA (ciclo 136v / fresco —) 📈",
-      "Div": "🟢 ALCISTA válida (16v)",
-      "BBWP": "⚪ ↓ 67.5%",
-      "Velas⏱": "M:— Az:— Me:13v B:—",
-      "Score": "2/5",
+      "Bitman": "RETROCESO ALCISTA (ciclo 137v / fresco —) 📈",
+      "Div": "🟢 ALCISTA válida (17v)",
+      "BBWP": "⚪ → 65.5%",
+      "Velas⏱": "M:— Az:— Me:— B:—",
+      "Score": "1/5",
       "Señal": "⛔ SIN SETUP",
-      "Razones": "MACD ⚪ decelerando | Azul K 🔴 negativo | Media K 🟢 en área (13v) | BBWP 🟢 alto 67% (compresión hace 30v) | PVI ⚪ sobre EMA25 decelerando | 🔴 bajo EMA200 — precaución | Bitman ⚪ retroceso alcista (136v) | 🟢 Div alcista RSI válida (16v) | 🔴 Precio bajo EMA200 — contexto bajista"
+      "Razones": "MACD ⚪ decelerando | Azul K 🔴 negativo | Media K 🔴 fuera | BBWP 🟢 alto 65% (compresión hace 31v) | PVI ⚪ sobre EMA25 decelerando | 🔴 bajo EMA200 — precaución | Bitman ⚪ retroceso alcista (137v) | 🟢 Div alcista RSI válida (17v) | 🔴 Precio bajo EMA200 — contexto bajista"
     },
     {
       "Ticker": "CAT",
